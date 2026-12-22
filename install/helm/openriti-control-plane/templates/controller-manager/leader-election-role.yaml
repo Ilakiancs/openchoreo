@@ -1,4 +1,4 @@
-{{- if .Values.controllerManager.rbac.create }}
+{{- if dig "rbac" "create" true .Values.controllerManager }}
 apiVersion: rbac.authorization.k8s.io/v1
 kind: Role
 metadata:
